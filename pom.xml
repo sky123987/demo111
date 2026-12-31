@@ -15,7 +15,11 @@
     <description>demo111</description>
     <url/>
     <licenses>
-        <license/>
+        <license>
+            <name>LicenseRef-MITNC-1.1</name>
+            <url>https://github.com/the-shop/mitnc</url>
+            <distribution>repo</distribution>
+        </license>
     </licenses>
     <developers>
         <developer/>
