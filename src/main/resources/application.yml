@@ -1,0 +1,40 @@
+spring:
+  application:
+    name: demo111
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 100MB
+  datasource:
+    url: jdbc:mysql://192.168.114.130:3306/cert_system?useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useUnicode=true&characterEncoding=utf8
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    # HikariCP 配置
+    hikari:
+      pool-name: CertHikariPool
+      minimum-idle: 5
+      maximum-pool-size: 15        # 小系统 10~20 足够，别超过 MySQL max_connections
+      connection-timeout: 30000    # 拿不到连接最多等 30s
+      idle-timeout: 600000         # 空闲 10 分钟回收
+      max-lifetime: 1800000        # 30 分钟，避免 MySQL wait_timeout 断掉
+      keepalive-time: 60000        # 60 秒，避免连接空闲被 MySQL wait_timeout 断掉，keepalive-time是连接空闲时的保活时间
+      validation-timeout: 5000     # 5 秒，避免连接验证超时，validation-timeout是连接验证的超时时间
+server:
+  address: 0.0.0.0
+  port: 8081
+mybatis:
+  mapper-locations: classpath*:org/example/demo111/**/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+aliyun:
+  oss:
+    region: cn-beijing
+    endpoint: https://oss-cn-beijing.aliyuncs.com
+    bucket-name: ${OSS_BUCKET_NAME:testdemo123123414}
+app:
+  reminder:
+    batch-size: 100
+  certificate:
+    expire-batch-size: 500

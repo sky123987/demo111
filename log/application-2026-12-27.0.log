@@ -1,0 +1,629 @@
+10:44:45.454 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.ApproveReminderFlowTempTest]: ApproveReminderFlowTempTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+10:44:45.612 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.ApproveReminderFlowTempTest
+10:44:46.075 INFO  o.e.demo111.ApproveReminderFlowTempTest - Starting ApproveReminderFlowTempTest using Java 25.0.2 with PID 50536 (started by lx in E:\newJava\project\demo111)
+10:44:46.076 INFO  o.e.demo111.ApproveReminderFlowTempTest - No active profile set, falling back to 1 default profile: "default"
+10:44:46.499 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+10:44:49.365 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: d3295790-da95-441c-a494-4360fdfeea8f
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+10:44:49.439 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+10:44:49.687 INFO  o.e.demo111.ApproveReminderFlowTempTest - Started ApproveReminderFlowTempTest in 3.918 seconds (process running for 5.54)
+10:44:49.716 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+10:44:50.036 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@70044113
+10:44:50.039 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+10:44:50.687 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=5，expireDate=2027-02-09，stage=30D，availableAt=2027-01-10T09:00
+10:44:50.691 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=5，expireDate=2027-02-09，stage=7D，availableAt=2027-02-02T09:00
+10:44:50.740 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=6，expireDate=2027-01-05，stage=7D，availableAt=2026-12-29T09:00
+10:44:50.787 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=8，expireDate=2027-04-05，stage=30D，availableAt=2027-03-06T09:00
+10:44:50.789 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=8，expireDate=2027-04-05，stage=7D，availableAt=2027-03-29T09:00
+10:44:50.882 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+10:44:50.888 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+10:45:57.991 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.ApproveReminderFlowTempTest]: ApproveReminderFlowTempTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+10:45:58.109 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.ApproveReminderFlowTempTest
+10:45:58.488 INFO  o.e.demo111.ApproveReminderFlowTempTest - Starting ApproveReminderFlowTempTest using Java 25.0.2 with PID 34992 (started by lx in E:\newJava\project\demo111)
+10:45:58.489 INFO  o.e.demo111.ApproveReminderFlowTempTest - No active profile set, falling back to 1 default profile: "default"
+10:45:58.814 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+10:46:00.917 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 35fd9ebd-b2d6-42e9-8101-b33c04759575
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+10:46:00.974 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+10:46:01.229 INFO  o.e.demo111.ApproveReminderFlowTempTest - Started ApproveReminderFlowTempTest in 2.982 seconds (process running for 4.253)
+10:46:01.256 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+10:46:01.492 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3c38e2bf
+10:46:01.493 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+10:46:02.105 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=9，expireDate=2027-02-09，stage=30D，availableAt=2027-01-10T09:00
+10:46:02.110 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=9，expireDate=2027-02-09，stage=7D，availableAt=2027-02-02T09:00
+10:46:02.184 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=10，expireDate=2027-01-05，stage=7D，availableAt=2026-12-29T09:00
+10:46:02.261 INFO  o.e.d.S.C.CertificationServiceImpl - 旧证书已过期，删除其通知，certificateId=11，删除数量=3
+10:46:02.275 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=12，expireDate=2027-04-05，stage=30D，availableAt=2027-03-06T09:00
+10:46:02.277 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=12，expireDate=2027-04-05，stage=7D，availableAt=2027-03-29T09:00
+10:46:02.377 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+10:46:02.386 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+10:47:06.145 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.ApproveReminderFlowTempTest]: ApproveReminderFlowTempTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+10:47:06.295 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.ApproveReminderFlowTempTest
+10:47:06.877 INFO  o.e.demo111.ApproveReminderFlowTempTest - Starting ApproveReminderFlowTempTest using Java 25.0.2 with PID 26916 (started by lx in E:\newJava\project\demo111)
+10:47:06.878 INFO  o.e.demo111.ApproveReminderFlowTempTest - No active profile set, falling back to 1 default profile: "default"
+10:47:07.438 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+10:47:10.210 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: b653ac9b-abfd-4801-bb7a-94430d6dd664
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+10:47:10.282 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+10:47:10.667 INFO  o.e.demo111.ApproveReminderFlowTempTest - Started ApproveReminderFlowTempTest in 4.159 seconds (process running for 5.853)
+10:47:10.702 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+10:47:11.007 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3810806c
+10:47:11.009 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+10:47:11.870 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=13，expireDate=2027-02-09，stage=30D，availableAt=2027-01-10T09:00
+10:47:11.875 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=13，expireDate=2027-02-09，stage=7D，availableAt=2027-02-02T09:00
+10:47:11.944 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=14，expireDate=2027-01-05，stage=7D，availableAt=2026-12-29T09:00
+10:47:12.013 INFO  o.e.d.S.C.CertificationServiceImpl - 旧证书已过期，删除其通知，certificateId=15，删除数量=3
+10:47:12.031 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=16，expireDate=2027-04-05，stage=30D，availableAt=2027-03-06T09:00
+10:47:12.038 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=16，expireDate=2027-04-05，stage=7D，availableAt=2027-03-29T09:00
+10:47:12.087 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Demo111ApplicationTests]: Demo111ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+10:47:12.090 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Demo111ApplicationTests
+10:47:12.216 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+10:47:12.224 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+17:12:50.698 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Demo111ApplicationTests]: Demo111ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:12:50.918 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Demo111ApplicationTests
+17:12:51.853 INFO  o.e.demo111.Demo111ApplicationTests - Starting Demo111ApplicationTests using Java 25.0.2 with PID 34520 (started by lx in E:\newJava\project\demo111)
+17:12:51.856 INFO  o.e.demo111.Demo111ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+17:12:52.778 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+17:12:57.569 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 012661c7-3c11-4eae-9a6a-0ee0dde17940
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+17:12:57.691 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+17:12:58.164 INFO  o.e.demo111.Demo111ApplicationTests - Started Demo111ApplicationTests in 6.932 seconds (process running for 10.169)
+17:12:58.204 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+17:12:58.890 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1ee0bb80
+17:12:58.896 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+17:12:59.506 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+17:12:59.531 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+17:16:08.133 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.ReminderStepTwoFourIntegrationTest]: ReminderStepTwoFourIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:16:08.348 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.ReminderStepTwoFourIntegrationTest
+17:16:09.042 INFO  o.e.d.ReminderStepTwoFourIntegrationTest - Starting ReminderStepTwoFourIntegrationTest using Java 25.0.2 with PID 45568 (started by lx in E:\newJava\project\demo111)
+17:16:09.044 INFO  o.e.d.ReminderStepTwoFourIntegrationTest - No active profile set, falling back to 1 default profile: "default"
+17:16:09.826 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+17:16:13.132 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 462c9448-b120-4431-9987-b4dc9d664069
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+17:16:13.211 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+17:16:13.617 INFO  o.e.d.ReminderStepTwoFourIntegrationTest - Started ReminderStepTwoFourIntegrationTest in 5.049 seconds (process running for 7.4)
+17:16:13.670 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+17:16:14.078 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@19e4602d
+17:16:14.080 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+17:16:14.985 INFO  o.e.d.S.C.CertificationServiceImpl - 旧证书已过期，删除其通知，certificateId=17，删除数量=3
+17:16:15.003 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=18，expireDate=2027-07-14，stage=30D，availableAt=2027-06-14T09:00
+17:16:15.006 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=18，expireDate=2027-07-14，stage=7D，availableAt=2027-07-07T09:00
+17:16:15.011 INFO  o.e.d.S.C.CertificationServiceImpl - 证书签发通知已生成，certificateId=18，recipientId=1
+17:16:15.110 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=19，expireDate=2027-02-24，stage=30D，availableAt=2027-01-25T09:00
+17:16:15.114 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=19，expireDate=2027-02-24，stage=7D，availableAt=2027-02-17T09:00
+17:16:15.121 INFO  o.e.d.S.C.CertificationServiceImpl - 证书签发通知已生成，certificateId=19，recipientId=3
+17:16:15.154 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 本轮查到2条到期待处理提醒任务，workerOwner=test-worker
+17:16:15.154 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 待处理提醒任务：id=20，certificateId=20，expireDate=2027-01-25，stage=30D，availableAt=2026-12-26T17:11:15
+17:16:15.154 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 待处理提醒任务：id=21，certificateId=20，expireDate=2027-01-02，stage=7D，availableAt=2026-12-26T17:14:15
+17:16:15.189 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=21，expireDate=2027-03-26，stage=30D，availableAt=2027-02-24T09:00
+17:16:15.191 INFO  o.e.d.S.C.CertificationServiceImpl - 已生成证书到期提醒任务，certificateId=21，expireDate=2027-03-26，stage=7D，availableAt=2027-03-19T09:00
+17:16:15.196 INFO  o.e.d.S.C.CertificationServiceImpl - 证书签发通知已生成，certificateId=21，recipientId=4
+17:16:15.353 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+17:16:15.370 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+17:19:15.545 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Demo111ApplicationTests]: Demo111ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:19:15.767 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Demo111ApplicationTests
+17:19:16.499 INFO  o.e.demo111.Demo111ApplicationTests - Starting Demo111ApplicationTests using Java 25.0.2 with PID 67588 (started by lx in E:\newJava\project\demo111)
+17:19:16.501 INFO  o.e.demo111.Demo111ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+17:19:17.245 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+17:19:20.903 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 0ce2f22b-217f-4a86-b160-1cd19a3e8518
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+17:19:20.980 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+17:19:21.387 INFO  o.e.demo111.Demo111ApplicationTests - Started Demo111ApplicationTests in 5.389 seconds (process running for 7.694)
+17:19:21.425 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+17:19:21.865 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4d5edb99
+17:19:21.868 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+17:19:22.340 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+17:19:22.351 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+17:44:11.585 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.ReminderTaskExecutionIntegrationTest]: ReminderTaskExecutionIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:44:11.796 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.ReminderTaskExecutionIntegrationTest
+17:44:12.423 INFO  o.e.d.ReminderTaskExecutionIntegrationTest - Starting ReminderTaskExecutionIntegrationTest using Java 25.0.2 with PID 14748 (started by lx in E:\newJava\project\demo111)
+17:44:12.425 INFO  o.e.d.ReminderTaskExecutionIntegrationTest - No active profile set, falling back to 1 default profile: "default"
+17:44:13.091 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+17:44:16.908 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 3e6ad40a-c48a-4ee0-bdf1-7ec1ed660261
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+17:44:16.982 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+17:44:17.308 INFO  o.e.d.ReminderTaskExecutionIntegrationTest - Started ReminderTaskExecutionIntegrationTest in 5.281 seconds (process running for 7.684)
+17:44:17.344 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+17:44:17.797 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4cae4b1a
+17:44:17.799 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+17:44:18.595 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 本轮查到1条到期待处理提醒任务，workerOwner=integration-test
+17:44:18.618 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 提醒任务校验失败：证书到期日已变化，certificateId=22，taskExpireDate=2027-02-05，currentExpireDate=2027-02-04
+17:44:18.624 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 提醒任务校验未通过，已标记 SKIPPED：taskId=26
+17:44:18.679 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 本轮查到1条到期待处理提醒任务，workerOwner=integration-test
+17:44:18.701 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 到期提醒任务处理成功：taskId=27，notificationId=37
+17:44:18.733 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 本轮查到1条到期待处理提醒任务，workerOwner=integration-test
+17:44:18.740 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 提醒任务校验失败：证书状态不可提醒，certificateId=24，status=VOID
+17:44:18.743 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 提醒任务校验未通过，已标记 SKIPPED：taskId=28
+17:44:18.857 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+17:44:18.864 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+17:46:04.647 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.ReminderTaskExecutionIntegrationTest]: ReminderTaskExecutionIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:46:04.810 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.ReminderTaskExecutionIntegrationTest
+17:46:05.348 INFO  o.e.d.ReminderTaskExecutionIntegrationTest - Starting ReminderTaskExecutionIntegrationTest using Java 25.0.2 with PID 75688 (started by lx in E:\newJava\project\demo111)
+17:46:05.350 INFO  o.e.d.ReminderTaskExecutionIntegrationTest - No active profile set, falling back to 1 default profile: "default"
+17:46:05.991 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+17:46:08.929 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: d7d36051-a3b5-40ea-89fa-f63a1b0b609d
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+17:46:08.999 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+17:46:09.315 INFO  o.e.d.ReminderTaskExecutionIntegrationTest - Started ReminderTaskExecutionIntegrationTest in 4.327 seconds (process running for 6.014)
+17:46:09.344 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+17:46:09.705 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6672b77c
+17:46:09.708 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+17:46:10.084 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 本轮查到1条到期待处理提醒任务，workerOwner=integration-rollback
+17:46:10.112 ERROR o.e.d.S.S.CheckExpiringServiceImpl - 到期提醒任务处理失败，该任务事务已回滚：taskId=29，certificateId=25
+java.lang.IllegalArgumentException: 未知的提醒阶段：BAD
+	at org.example.demo111.Service.Schedule.CheckExpiring.CheckExpiringServiceImpl.stageText(CheckExpiringServiceImpl.java:174)
+	at org.example.demo111.Service.Schedule.CheckExpiring.CheckExpiringServiceImpl.processTask(CheckExpiringServiceImpl.java:101)
+	at org.example.demo111.Service.Schedule.CheckExpiring.CheckExpiringServiceImpl.lambda$checkExpiring$0(CheckExpiringServiceImpl.java:52)
+	at org.springframework.transaction.support.TransactionOperations.lambda$executeWithoutResult$0(TransactionOperations.java:68)
+	at org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:137)
+	at org.springframework.transaction.support.TransactionOperations.executeWithoutResult(TransactionOperations.java:67)
+	at org.example.demo111.Service.Schedule.CheckExpiring.CheckExpiringServiceImpl.checkExpiring(CheckExpiringServiceImpl.java:52)
+	at org.example.demo111.ReminderTaskExecutionIntegrationTest.shouldRollbackClaimWhenTaskProcessingFails(ReminderTaskExecutionIntegrationTest.java:141)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:701)
+	at org.junit.platform.commons.support.ReflectionSupport.invokeMethod(ReflectionSupport.java:502)
+	at org.junit.jupiter.engine.support.MethodReflectionUtils.invoke(MethodReflectionUtils.java:45)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:61)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:124)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:163)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:148)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:123)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:105)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:99)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:66)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:47)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:39)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:104)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:98)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invokeVoid(InterceptingExecutableInvoker.java:71)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$0(TestMethodTestDescriptor.java:219)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:215)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:157)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:70)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:176)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:246)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:218)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:179)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:108)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:157)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:125)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$2(InterceptingLauncher.java:57)
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:56)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.apache.maven.surefire.api.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:125)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.executeWithCancellationToken(LauncherAdapter.java:68)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.execute(LauncherAdapter.java:54)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:203)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:168)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:136)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+17:46:10.188 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 本轮查到1条到期待处理提醒任务，workerOwner=integration-test
+17:46:10.197 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 提醒任务校验失败：证书到期日已变化，certificateId=26，taskExpireDate=2027-02-05，currentExpireDate=2027-02-04
+17:46:10.201 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 提醒任务校验未通过，已标记 SKIPPED：taskId=30
+17:46:10.230 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 本轮查到1条到期待处理提醒任务，workerOwner=integration-test
+17:46:10.253 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 到期提醒任务处理成功：taskId=31，notificationId=38
+17:46:10.288 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 本轮查到1条到期待处理提醒任务，workerOwner=integration-test
+17:46:10.296 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 提醒任务校验失败：证书状态不可提醒，certificateId=28，status=VOID
+17:46:10.302 INFO  o.e.d.S.S.CheckExpiringServiceImpl - 提醒任务校验未通过，已标记 SKIPPED：taskId=32
+17:46:10.324 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+17:46:10.332 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+17:47:15.700 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Demo111ApplicationTests]: Demo111ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:47:15.850 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Demo111ApplicationTests
+17:47:16.374 INFO  o.e.demo111.Demo111ApplicationTests - Starting Demo111ApplicationTests using Java 25.0.2 with PID 42752 (started by lx in E:\newJava\project\demo111)
+17:47:16.376 INFO  o.e.demo111.Demo111ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+17:47:16.903 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+17:47:19.479 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: e2e55aed-10fc-4235-9b35-5b202a370c0a
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+17:47:19.556 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+17:47:19.851 INFO  o.e.demo111.Demo111ApplicationTests - Started Demo111ApplicationTests in 3.827 seconds (process running for 5.544)
+17:47:19.886 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+17:47:20.228 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@47521a23
+17:47:20.232 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+17:47:20.653 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+17:47:20.674 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+18:11:41.557 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Demo111ApplicationTests]: Demo111ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:11:41.717 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Demo111ApplicationTests
+18:11:42.337 INFO  o.e.demo111.Demo111ApplicationTests - Starting Demo111ApplicationTests using Java 25.0.2 with PID 14396 (started by lx in E:\newJava\project\demo111)
+18:11:42.338 INFO  o.e.demo111.Demo111ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+18:11:43.108 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+18:11:46.294 WARN  o.s.w.c.s.GenericWebApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'expiredServiceImpl': Injection of autowired dependencies failed
+18:11:46.318 INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+18:11:46.340 ERROR o.springframework.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'expiredServiceImpl': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:498)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1446)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:602)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1218)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1184)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1121)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:983)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:620)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:765)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:454)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321)
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$2(SpringBootContextLoader.java:148)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46)
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1474)
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:573)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:148)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:114)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:247)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.lambda$loadContext$0(DefaultCacheAwareContextLoaderDelegate.java:167)
+	at org.springframework.test.context.cache.DefaultContextCache.put(DefaultContextCache.java:172)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:160)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:128)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:203)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$1(ClassBasedTestDescriptor.java:423)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:428)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$0(ClassBasedTestDescriptor.java:422)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:186)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1716)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:153)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:176)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:632)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:422)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$0(ClassBasedTestDescriptor.java:334)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:333)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$1(ClassBasedTestDescriptor.java:322)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$0(ClassBasedTestDescriptor.java:321)
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:27)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$0(TestMethodTestDescriptor.java:127)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:126)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:70)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$0(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:110)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:246)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:218)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:179)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:108)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:157)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:125)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$2(InterceptingLauncher.java:57)
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:56)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.apache.maven.surefire.api.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:125)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.executeWithCancellationToken(LauncherAdapter.java:68)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.execute(LauncherAdapter.java:54)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:203)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:168)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:136)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.springframework.util.PlaceholderResolutionException: Could not resolve placeholder 'expire-batch-size' in value "${expire-batch-size}"
+	at org.springframework.util.PlaceholderResolutionException.withValue(PlaceholderResolutionException.java:81)
+	at org.springframework.util.PlaceholderParser$ParsedValue.resolve(PlaceholderParser.java:296)
+	at org.springframework.util.PlaceholderParser.replacePlaceholders(PlaceholderParser.java:129)
+	at org.springframework.util.PropertyPlaceholderHelper.replacePlaceholders(PropertyPlaceholderHelper.java:96)
+	at org.springframework.core.env.AbstractPropertyResolver.doResolvePlaceholders(AbstractPropertyResolver.java:286)
+	at org.springframework.core.env.AbstractPropertyResolver.resolveRequiredPlaceholders(AbstractPropertyResolver.java:257)
+	at org.springframework.context.support.PropertySourcesPlaceholderConfigurer.lambda$processProperties$0(PropertySourcesPlaceholderConfigurer.java:184)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.resolveEmbeddedValue(AbstractBeanFactory.java:959)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1672)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1651)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:763)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:747)
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:492)
+	... 110 common frames omitted
+18:11:46.357 WARN  o.s.test.context.TestContextManager - Caught exception while allowing TestExecutionListener [org.springframework.test.context.web.ServletTestExecutionListener] to prepare test instance [org.example.demo111.Demo111ApplicationTests@45f8415b]
+java.lang.IllegalStateException: Failed to load ApplicationContext for [WebMergedContextConfiguration@36a1fd20 testClass = org.example.demo111.Demo111ApplicationTests, locations = [], classes = [org.example.demo111.Demo111Application], contextInitializerClasses = [], activeProfiles = [], propertySourceDescriptors = [], propertySourceProperties = ["org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true"], contextCustomizers = [org.springframework.boot.test.context.PropertyMappingContextCustomizer@0, org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@36b6964d, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@6979efad, org.springframework.boot.test.autoconfigure.OnFailureConditionReportContextCustomizerFactory$OnFailureConditionReportContextCustomizer@315ba14a, org.springframework.test.context.support.DynamicPropertiesContextCustomizer@0, org.springframework.boot.webmvc.test.autoconfigure.WebDriverContextCustomizer@3f3ddbd9, org.springframework.boot.web.server.context.SpringBootTestRandomPortContextCustomizerFactory$Customizer@30865a90, org.springframework.boot.test.context.SpringBootTestAnnotation@359e0820], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.lambda$loadContext$0(DefaultCacheAwareContextLoaderDelegate.java:195)
+	at org.springframework.test.context.cache.DefaultContextCache.put(DefaultContextCache.java:172)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:160)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:128)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:203)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$1(ClassBasedTestDescriptor.java:423)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:428)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$0(ClassBasedTestDescriptor.java:422)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:186)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1716)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:153)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:176)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:632)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:422)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$0(ClassBasedTestDescriptor.java:334)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:333)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$1(ClassBasedTestDescriptor.java:322)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$0(ClassBasedTestDescriptor.java:321)
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:27)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$0(TestMethodTestDescriptor.java:127)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:126)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:70)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$0(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:110)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:246)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:218)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:179)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:108)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:157)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:125)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$2(InterceptingLauncher.java:57)
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:56)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.apache.maven.surefire.api.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:125)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.executeWithCancellationToken(LauncherAdapter.java:68)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.execute(LauncherAdapter.java:54)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:203)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:168)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:136)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'expiredServiceImpl': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:498)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1446)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:602)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1218)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1184)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1121)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:983)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:620)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:765)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:454)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321)
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$2(SpringBootContextLoader.java:148)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46)
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1474)
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:573)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:148)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:114)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:247)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.lambda$loadContext$0(DefaultCacheAwareContextLoaderDelegate.java:167)
+	... 86 common frames omitted
+Caused by: org.springframework.util.PlaceholderResolutionException: Could not resolve placeholder 'expire-batch-size' in value "${expire-batch-size}"
+	at org.springframework.util.PlaceholderResolutionException.withValue(PlaceholderResolutionException.java:81)
+	at org.springframework.util.PlaceholderParser$ParsedValue.resolve(PlaceholderParser.java:296)
+	at org.springframework.util.PlaceholderParser.replacePlaceholders(PlaceholderParser.java:129)
+	at org.springframework.util.PropertyPlaceholderHelper.replacePlaceholders(PropertyPlaceholderHelper.java:96)
+	at org.springframework.core.env.AbstractPropertyResolver.doResolvePlaceholders(AbstractPropertyResolver.java:286)
+	at org.springframework.core.env.AbstractPropertyResolver.resolveRequiredPlaceholders(AbstractPropertyResolver.java:257)
+	at org.springframework.context.support.PropertySourcesPlaceholderConfigurer.lambda$processProperties$0(PropertySourcesPlaceholderConfigurer.java:184)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.resolveEmbeddedValue(AbstractBeanFactory.java:959)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1672)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1651)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:763)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:747)
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:492)
+	... 110 common frames omitted
+18:47:49.419 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Demo111ApplicationTests]: Demo111ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:47:49.564 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Demo111ApplicationTests
+18:47:50.075 INFO  o.e.demo111.Demo111ApplicationTests - Starting Demo111ApplicationTests using Java 25.0.2 with PID 56092 (started by lx in E:\newJava\project\demo111)
+18:47:50.076 INFO  o.e.demo111.Demo111ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+18:47:50.554 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+18:47:53.139 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 3e2b70b2-1229-4717-b2ad-e780481a50fa
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+18:47:53.200 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+18:47:53.487 INFO  o.e.demo111.Demo111ApplicationTests - Started Demo111ApplicationTests in 3.7 seconds (process running for 5.479)
+18:47:53.512 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+18:47:53.923 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@94009e
+18:47:53.926 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+18:47:54.265 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+18:47:54.297 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+18:49:13.277 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.TempExpiredNotificationCleanupTests]: TempExpiredNotificationCleanupTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:49:13.407 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.TempExpiredNotificationCleanupTests
+18:49:13.871 INFO  o.e.d.TempExpiredNotificationCleanupTests - Starting TempExpiredNotificationCleanupTests using Java 25.0.2 with PID 28636 (started by lx in E:\newJava\project\demo111)
+18:49:13.872 INFO  o.e.d.TempExpiredNotificationCleanupTests - No active profile set, falling back to 1 default profile: "default"
+18:49:14.336 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+18:49:16.219 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 84f481de-69ba-4fb2-9409-7b09f8d400f1
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+18:49:16.263 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+18:49:16.475 INFO  o.e.d.TempExpiredNotificationCleanupTests - Started TempExpiredNotificationCleanupTests in 2.916 seconds (process running for 4.233)
+18:49:16.497 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+18:49:16.773 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@e802068
+18:49:16.774 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+18:49:47.022 WARN  o.s.s.concurrent.ThreadPoolTaskScheduler - Timed out while waiting for executor 'setTaskScheduler' to terminate
+18:49:47.096 INFO  o.e.d.S.S.Expired.ExpiredServiceImpl - 本批过期证书处理完成：证书 2 张，删除关联通知 6 条
+18:49:47.105 INFO  o.e.d.S.S.Expired.ExpiredServiceImpl - 本批过期证书处理完成：证书 1 张，删除关联通知 3 条
+18:49:47.196 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+18:49:47.203 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+18:50:32.034 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Demo111ApplicationTests]: Demo111ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:50:32.157 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Demo111ApplicationTests
+18:50:32.601 INFO  o.e.demo111.Demo111ApplicationTests - Starting Demo111ApplicationTests using Java 25.0.2 with PID 53564 (started by lx in E:\newJava\project\demo111)
+18:50:32.602 INFO  o.e.demo111.Demo111ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+18:50:33.050 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+18:50:34.958 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 2bd9e662-09a2-4473-bec1-f21a3e0fbba3
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+18:50:35.000 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+18:50:35.200 INFO  o.e.demo111.Demo111ApplicationTests - Started Demo111ApplicationTests in 2.898 seconds (process running for 4.331)
+18:50:35.229 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+18:50:35.521 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@31c57207
+18:50:35.523 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+18:50:35.837 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+18:50:35.859 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

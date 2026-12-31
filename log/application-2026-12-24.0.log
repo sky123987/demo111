@@ -1,0 +1,101 @@
+11:42:00.599 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Demo111ApplicationTests]: Demo111ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:42:00.732 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Demo111ApplicationTests
+11:42:01.233 INFO  o.e.demo111.Demo111ApplicationTests - Starting Demo111ApplicationTests using Java 25.0.2 with PID 33696 (started by lx in E:\newJava\project\demo111)
+11:42:01.234 INFO  o.e.demo111.Demo111ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+11:42:01.715 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+11:42:03.973 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: d202fb94-6b89-4533-a6ed-2a3a7975dc16
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+11:42:04.025 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+11:42:04.250 INFO  o.e.demo111.Demo111ApplicationTests - Started Demo111ApplicationTests in 3.361 seconds (process running for 4.709)
+11:44:36.188 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Demo111ApplicationTests]: Demo111ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:44:36.302 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Demo111ApplicationTests
+11:44:36.662 INFO  o.e.demo111.Demo111ApplicationTests - Starting Demo111ApplicationTests using Java 25.0.2 with PID 4160 (started by lx in E:\newJava\project\demo111)
+11:44:36.664 INFO  o.e.demo111.Demo111ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+11:44:37.017 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+11:44:38.878 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 55eb3175-f766-426d-bc36-7782f309060b
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+11:44:38.938 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+11:44:39.182 INFO  o.e.demo111.Demo111ApplicationTests - Started Demo111ApplicationTests in 2.738 seconds (process running for 4.874)
+11:47:14.344 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Demo111ApplicationTests]: Demo111ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:47:14.451 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Demo111ApplicationTests
+11:47:14.816 INFO  o.e.demo111.Demo111ApplicationTests - Starting Demo111ApplicationTests using Java 25.0.2 with PID 9912 (started by lx in E:\newJava\project\demo111)
+11:47:14.817 INFO  o.e.demo111.Demo111ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+11:47:15.176 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+11:47:17.119 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: d0106c1b-2416-416f-a455-a1ae1cdfe588
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+11:47:17.185 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+11:47:17.414 INFO  o.e.demo111.Demo111ApplicationTests - Started Demo111ApplicationTests in 2.825 seconds (process running for 4.924)
+15:21:33.459 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Demo111ApplicationTests]: Demo111ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+15:21:33.560 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Demo111ApplicationTests
+15:21:33.944 INFO  o.e.demo111.Demo111ApplicationTests - Starting Demo111ApplicationTests using Java 25.0.2 with PID 33804 (started by lx in E:\newJava\project\demo111)
+15:21:33.945 INFO  o.e.demo111.Demo111ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+15:21:34.337 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+15:21:36.082 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: b4721bc4-34a7-49aa-80ec-4adbfcbd300e
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+15:21:36.129 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+15:21:36.332 INFO  o.e.demo111.Demo111ApplicationTests - Started Demo111ApplicationTests in 2.624 seconds (process running for 4.741)
+16:17:49.068 INFO  o.e.d.S.C.CertificationServiceImpl - 已撤销续期申请，id=42，原因=申请人撤销
+16:18:22.894 INFO  o.e.d.S.C.CertificationServiceImpl - 已撤销续期申请，id=42，原因=申请人撤销
+16:18:23.110 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Demo111ApplicationTests]: Demo111ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+16:18:23.266 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Demo111ApplicationTests
+16:18:23.677 INFO  o.e.demo111.Demo111ApplicationTests - Starting Demo111ApplicationTests using Java 25.0.2 with PID 2972 (started by lx in E:\newJava\project\demo111)
+16:18:23.677 INFO  o.e.demo111.Demo111ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+16:18:24.231 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+16:18:26.321 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 3648e4cc-44af-4e85-97ef-3b99e0aeb0eb
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+16:18:26.390 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+16:18:26.798 INFO  o.e.demo111.Demo111ApplicationTests - Started Demo111ApplicationTests in 3.366 seconds (process running for 5.657)
+17:44:58.932 INFO  org.example.demo111.Demo111Application - Starting Demo111Application using Java 25.0.2 with PID 15992 (E:\newJava\project\demo111\target\classes started by lx in E:\newJava\project\demo111)
+17:44:58.934 INFO  org.example.demo111.Demo111Application - No active profile set, falling back to 1 default profile: "default"
+17:44:59.189 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+17:45:00.003 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+17:45:00.014 INFO  o.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+17:45:00.015 INFO  o.apache.catalina.core.StandardService - Starting service [Tomcat]
+17:45:00.015 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.14]
+17:45:00.051 INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1091 ms
+17:45:00.703 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: e2c9d287-6bab-4104-96c4-cefd83ae8358
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+17:45:00.728 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+17:45:00.824 INFO  o.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+17:45:00.834 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+17:45:00.838 INFO  org.example.demo111.Demo111Application - Started Demo111Application in 2.189 seconds (process running for 3.119)
+17:45:05.637 INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+17:45:05.642 INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+17:46:15.254 INFO  o.e.d.S.C.CertificationServiceImpl - 已撤销续期申请，id=42，原因=申请人撤销
+17:46:15.435 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Demo111ApplicationTests]: Demo111ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:46:15.573 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Demo111ApplicationTests
+17:46:16.052 INFO  o.e.demo111.Demo111ApplicationTests - Starting Demo111ApplicationTests using Java 25.0.2 with PID 20248 (started by lx in E:\newJava\project\demo111)
+17:46:16.056 INFO  o.e.demo111.Demo111ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+17:46:16.562 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+17:46:18.729 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 15d37c27-6325-44fa-89af-b5a989ed8ca2
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+17:46:18.783 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+17:46:18.957 INFO  o.e.demo111.Demo111ApplicationTests - Started Demo111ApplicationTests in 3.238 seconds (process running for 6.184)

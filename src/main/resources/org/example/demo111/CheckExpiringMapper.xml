@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.example.demo111.Mapper.CheckExpiringMapper">
+    <select id="SelectNotificationIds" resultType="int">
+        -- ① 查候选
+        SELECT id
+        FROM job_task
+        WHERE status = 'PENDING'
+        AND available_at &lt;= NOW()
+        AND attempts &lt; max_attempts
+        ORDER BY available_at, id
+        LIMIT #{batchSize}
+        FOR UPDATE SKIP LOCKED;
+    </select>
+    <update id="UpdateNotificationStatus" >
+        UPDATE job_task
+        SET status = 'RUNNING',
+        worker_id = #{workerOwner},
+        lease_until = DATE_ADD(NOW(), INTERVAL 5 MINUTE),
+        attempts = attempts + 1,
+        updated_at = NOW()
+        WHERE id IN
+        <foreach collection="list" item="id" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+        AND status = 'PENDING'
+        AND available_at &lt;= NOW()
+        AND attempts &lt; max_attempts;
+    </update>
+    <select id="SelectNotificationById" resultType="org.example.demo111.Pojo.Schedule.CheckExpiringPojo">
+<!--        id, certificate_id, expire_date, stage-->
+        SELECT
+        FROM job_task
+        WHERE worker_id = #{workerOwner}
+        AND status = 'RUNNING'
+        ORDER BY id;
+    </select>
+</mapper>

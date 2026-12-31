@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.example.demo111.Mapper.ExpiredMapper">
+    <update id="updateExpired" >
+        UPDATE certificate SET status = 'EXPIRED' ,updated_at=NOW() WHERE id IN
+        <foreach item="id" collection="expiredIds" separator="," open="(" close=")">
+            #{id}
+        </foreach>
+        AND status IN ('VALID', 'EXPIRING')
+        AND deleted = 0;
+    </update>
+</mapper>

@@ -1,0 +1,39 @@
+11:41:43.028 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Mapper.NotificationMapperTest]: NotificationMapperTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:41:43.231 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Mapper.NotificationMapperTest
+11:41:43.626 INFO  o.e.d.Mapper.NotificationMapperTest - Starting NotificationMapperTest using Java 25.0.2 with PID 89240 (started by lx in E:\newJava\project\demo111)
+11:41:43.627 INFO  o.e.d.Mapper.NotificationMapperTest - No active profile set, falling back to 1 default profile: "default"
+11:41:44.084 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+11:41:46.224 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 2fed4e4e-c298-4980-9231-4b964bcb8666
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+11:41:46.276 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+11:41:46.503 INFO  o.e.d.Mapper.NotificationMapperTest - Started NotificationMapperTest in 3.117 seconds (process running for 4.444)
+11:41:46.539 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+11:41:46.835 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6d658aa8
+11:41:46.836 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+11:41:47.454 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+11:41:47.461 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+11:47:58.755 INFO  o.e.d.S.C.CertificationServiceImpl - 已撤销续期申请，id=42，原因=申请人撤销
+11:47:58.949 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Demo111ApplicationTests]: Demo111ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:47:59.065 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Demo111ApplicationTests
+11:47:59.465 INFO  o.e.demo111.Demo111ApplicationTests - Starting Demo111ApplicationTests using Java 25.0.2 with PID 85936 (started by lx in E:\newJava\project\demo111)
+11:47:59.466 INFO  o.e.demo111.Demo111ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+11:47:59.839 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+11:48:01.735 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 0fbb938c-8328-496f-a780-71a77baa050b
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+11:48:01.790 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+11:48:02.066 INFO  o.e.demo111.Demo111ApplicationTests - Started Demo111ApplicationTests in 2.865 seconds (process running for 5.139)
+11:48:02.100 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Mapper.NotificationMapperTest]: NotificationMapperTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:48:02.116 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Mapper.NotificationMapperTest
+11:48:02.134 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+11:48:02.375 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@79169472
+11:48:02.377 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+11:48:02.671 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+11:48:02.677 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

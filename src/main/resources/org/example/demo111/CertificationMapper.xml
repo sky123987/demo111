@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.example.demo111.Mapper.CertificationMapper">
+    <update id="updateCertification" useGeneratedKeys="true" keyProperty="id">
+        UPDATE certificate
+        SET name = #{name},
+            cert_no = #{certNo},
+            type_id = #{typeId},
+            holder_type = #{holderType},
+            holder_id = #{holderId},
+            issue_org = #{issueOrg},
+            issue_date = #{issueDate},
+            expire_date = #{expireDate},
+            status = #{status},
+            remark = #{remark},
+            updated_at = #{updatedAt}
+        WHERE id = #{id};
+    </update>
+    <delete id="deleteCertificateById">
+        DELETE FROM certificate
+        WHERE id = #{id};
+    </delete>
+    <select id="getPage" resultType="org.example.demo111.Pojo.Certificate.CertificateDetailedPojo">
+        SELECT
+        c.id                                      AS id,
+        c.name                                    AS name,
+        c.cert_no                                 AS certNo,
+        c.type_id                                 AS typeId,
+        ct.name                                   AS typeName,
+        c.holder_type                             AS holderType,
+        c.holder_id                               AS holderId,
+        CASE c.holder_type
+        WHEN 'PERSON' THEN COALESCE(u.nickname, u.username)
+        WHEN 'DEPT'   THEN d.name
+        ELSE NULL
+<!--        &#45;&#45; 如 COMPANY 无对应表，返回 NULL（也可改为返回 'COMPANY' 等占位）-->
+        END                                       AS holderName,
+        c.issue_org                               AS issueOrg,
+        c.issue_date                              AS issueDate,
+        c.expire_date                             AS expireDate,
+        c.status                                  AS status,
+        DATEDIFF(c.expire_date, CURDATE())        AS daysToExpire,
+        c.remark                                  AS remark,
+        c.created_at                              AS createdAt,
+        c.updated_at                              AS updatedAt
+        FROM certificate c
+        LEFT JOIN certificate_type ct
+        ON ct.id = c.type_id
+        LEFT JOIN sys_user u
+        ON c.holder_type = 'PERSON'
+        AND u.id = c.holder_id
+        LEFT JOIN sys_dept d
+        ON c.holder_type = 'DEPT'
+        AND d.id = c.holder_id
+        WHERE c.deleted = 0
+        <if test="pageVOPojo.keyWord != null">
+            AND c.name LIKE CONCAT('%', #{pageVOPojo.keyWord}, '%')
+        </if>
+        <if test="pageVOPojo.typeId != null">
+            AND c.type_id = #{pageVOPojo.typeId}
+        </if>
+        <if test="pageVOPojo.status != null">
+            AND c.status = #{pageVOPojo.status}
+        </if>
+        <if test="pageVOPojo.holderType != null">
+            AND c.holder_type = #{pageVOPojo.holderType}
+        </if>
+        <if test="pageVOPojo.deptId != null">
+            AND c.holder_id = #{pageVOPojo.deptId}
+        </if>
+        ORDER BY c.id DESC;
+    </select>
+    <select id="getCertificateById" resultType="org.example.demo111.Pojo.Certificate.CertificationAttachmentPojo">
+<!--        sql语句秩序查找CertificationAttachmentPojo之中的数据-->
+        SELECT id, file_name, file_size, content_type, scan_status, uploaded_at
+        FROM certification_attachment
+        WHERE deleted = 0
+        AND id = #{id};
+    </select>
+    <insert id="addCertification" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO certificate (name, cert_no, type_id, holder_type, holder_id, issue_org, issue_date, expire_date, remark, created_at, updated_at, status)
+        VALUES (#{name}, #{certNo}, #{typeId}, #{holderType}, #{holderId}, #{issueOrg}, #{issueDate}, #{expireDate}, #{remark}, #{createdAt}, #{updatedAt},DRAFT);
+    </insert>
+
+</mapper>

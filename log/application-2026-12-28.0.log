@@ -1,0 +1,268 @@
+09:55:56.880 INFO  org.example.demo111.Demo111Application - Starting Demo111Application using Java 25.0.2 with PID 83528 (E:\newJava\project\demo111\target\classes started by lx in E:\newJava\project\demo111)
+09:55:56.884 INFO  org.example.demo111.Demo111Application - No active profile set, falling back to 1 default profile: "default"
+09:55:57.155 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+09:55:58.122 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+09:55:58.132 INFO  o.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-8080"]
+09:55:58.133 INFO  o.apache.catalina.core.StandardService - Starting service [Tomcat]
+09:55:58.133 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.14]
+09:55:58.173 INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1255 ms
+09:55:58.924 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 3a4f2f60-ba48-4a3c-bbc4-7d24281c1551
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+09:55:58.949 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+09:55:59.053 INFO  o.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-8080"]
+09:55:59.058 WARN  o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+09:55:59.082 INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+09:55:59.093 ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+09:58:48.294 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [org.example.demo111.Demo111ApplicationTests]: Demo111ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+09:58:48.500 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration org.example.demo111.Demo111Application for test class org.example.demo111.Demo111ApplicationTests
+09:58:48.942 INFO  o.e.demo111.Demo111ApplicationTests - Starting Demo111ApplicationTests using Java 25.0.2 with PID 76112 (started by lx in E:\newJava\project\demo111)
+09:58:48.944 INFO  o.e.demo111.Demo111ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+09:58:49.509 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+09:58:52.227 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 62e0b533-abeb-4ac4-8c38-fe2f14cfafa2
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+09:58:52.281 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+09:58:52.585 INFO  o.e.demo111.Demo111ApplicationTests - Started Demo111ApplicationTests in 3.918 seconds (process running for 6.317)
+09:58:52.606 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+09:58:52.994 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@603d1fdb
+09:58:52.997 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+09:58:53.248 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+09:58:53.286 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+09:59:57.793 INFO  org.example.demo111.Demo111Application - Starting Demo111Application v0.0.1-SNAPSHOT using Java 25.0.2 with PID 28868 (E:\newJava\project\demo111\target\demo111-0.0.1-SNAPSHOT.jar started by lx in E:\newJava\project\demo111)
+09:59:57.804 INFO  org.example.demo111.Demo111Application - No active profile set, falling back to 1 default profile: "default"
+09:59:58.267 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+09:59:59.283 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+09:59:59.297 INFO  o.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-8080"]
+09:59:59.301 INFO  o.apache.catalina.core.StandardService - Starting service [Tomcat]
+09:59:59.301 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.14]
+09:59:59.327 INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1441 ms
+10:00:00.380 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: af114637-5671-45b9-adb9-c084f4723d3e
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+10:00:00.423 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+10:00:00.572 INFO  o.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-8080"]
+10:00:00.592 WARN  o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+10:00:00.707 INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+10:00:00.728 ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+10:01:18.724 INFO  org.example.demo111.Demo111Application - Starting Demo111Application v0.0.1-SNAPSHOT using Java 25.0.2 with PID 79208 (E:\newJava\project\demo111\target\demo111-0.0.1-SNAPSHOT.jar started by lx in E:\newJava\project\demo111)
+10:01:18.729 INFO  org.example.demo111.Demo111Application - No active profile set, falling back to 1 default profile: "default"
+10:01:19.179 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+10:01:20.475 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 18080 (http)
+10:01:20.492 INFO  o.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-18080"]
+10:01:20.496 INFO  o.apache.catalina.core.StandardService - Starting service [Tomcat]
+10:01:20.497 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.14]
+10:01:20.530 INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1738 ms
+10:01:22.080 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 5f561254-be3b-4dc7-a62d-1292a59f04c8
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+10:01:22.151 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+10:01:22.388 INFO  o.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-18080"]
+10:01:22.437 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 18080 (http) with context path '/'
+10:01:22.465 INFO  org.example.demo111.Demo111Application - Started Demo111Application in 4.145 seconds (process running for 4.81)
+10:01:22.492 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+10:01:22.922 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5b0a36da
+10:01:22.925 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+10:03:42.544 INFO  org.example.demo111.Demo111Application - Starting Demo111Application v0.0.1-SNAPSHOT using Java 25.0.2 with PID 79140 (E:\newJava\project\demo111\target\demo111-0.0.1-SNAPSHOT.jar started by lx in E:\newJava\project\demo111)
+10:03:42.549 INFO  org.example.demo111.Demo111Application - No active profile set, falling back to 1 default profile: "default"
+10:03:43.023 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+10:03:44.262 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+10:03:44.287 INFO  o.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-8081"]
+10:03:44.293 INFO  o.apache.catalina.core.StandardService - Starting service [Tomcat]
+10:03:44.294 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.14]
+10:03:44.351 INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1732 ms
+10:03:45.744 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 74efd4a6-75dc-4f13-b097-963b00d02593
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+10:03:45.825 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+10:03:46.155 INFO  o.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-8081"]
+10:03:46.193 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+10:03:46.220 INFO  org.example.demo111.Demo111Application - Started Demo111Application in 4.218 seconds (process running for 5.002)
+10:03:46.251 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+10:03:46.566 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4e0f11a2
+10:03:46.570 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+10:39:17.106 INFO  org.example.demo111.Demo111Application - Starting Demo111Application using Java 25.0.2 with PID 14868 (E:\newJava\project\demo111\target\classes started by lx in E:\newJava\project\demo111)
+10:39:17.112 INFO  org.example.demo111.Demo111Application - No active profile set, falling back to 1 default profile: "default"
+10:39:17.766 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+10:39:24.262 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+10:39:24.289 INFO  o.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+10:39:24.291 INFO  o.apache.catalina.core.StandardService - Starting service [Tomcat]
+10:39:24.292 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.14]
+10:39:24.385 INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 7194 ms
+10:39:26.365 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: b233f231-2feb-4a5a-b52b-3f0860284c1c
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+10:39:26.427 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+10:39:26.642 INFO  o.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+10:39:26.651 WARN  o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+10:39:26.704 INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+10:39:26.721 ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+10:42:17.625 INFO  org.example.demo111.Demo111Application - Starting Demo111Application v0.0.1-SNAPSHOT using Java 25.0.2 with PID 81068 (E:\newJava\project\demo111\target\demo111-0.0.1-SNAPSHOT.jar started by lx in E:\newJava\project\demo111)
+10:42:17.630 INFO  org.example.demo111.Demo111Application - No active profile set, falling back to 1 default profile: "default"
+10:42:18.030 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+10:42:19.194 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+10:42:19.213 INFO  o.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-8081"]
+10:42:19.218 INFO  o.apache.catalina.core.StandardService - Starting service [Tomcat]
+10:42:19.218 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.14]
+10:42:19.255 INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1560 ms
+10:42:20.701 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: d9a93bcc-3aa6-4bbd-ad57-a5b1b3cd76fd
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+10:42:20.779 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+10:42:21.035 INFO  o.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-8081"]
+10:42:21.082 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+10:42:21.105 INFO  org.example.demo111.Demo111Application - Started Demo111Application in 3.953 seconds (process running for 4.683)
+10:42:21.120 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+10:42:21.503 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4c1ff3d0
+10:42:21.506 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+10:43:39.156 INFO  org.example.demo111.Demo111Application - Starting Demo111Application using Java 25.0.2 with PID 82096 (E:\newJava\project\demo111\target\classes started by lx in E:\newJava\project\demo111)
+10:43:39.157 INFO  org.example.demo111.Demo111Application - No active profile set, falling back to 1 default profile: "default"
+10:43:39.360 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+10:43:39.940 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+10:43:39.951 INFO  o.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-8081"]
+10:43:39.952 INFO  o.apache.catalina.core.StandardService - Starting service [Tomcat]
+10:43:39.952 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.14]
+10:43:39.988 INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 804 ms
+10:43:40.623 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 9ca1eeb8-d431-4a2d-94b1-d1cd26b14dee
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+10:43:40.649 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+10:43:40.763 INFO  o.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-8081"]
+10:43:40.773 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+10:43:40.781 INFO  org.example.demo111.Demo111Application - Started Demo111Application in 1.849 seconds (process running for 2.392)
+10:43:40.799 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+10:43:40.950 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@8979674
+10:43:40.951 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+10:44:55.345 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+10:44:55.345 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+10:44:55.346 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+10:54:03.432 INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+10:54:03.439 INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+10:54:03.443 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+10:54:03.448 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+10:58:21.134 INFO  org.example.demo111.test.test01 - X-Real-IP=null, X-Forwarded-For=null, remoteAddr=127.0.0.1
+11:01:10.878 INFO  org.example.demo111.Demo111Application - Starting Demo111Application using Java 25.0.2 with PID 86464 (E:\newJava\project\demo111\target\classes started by lx in E:\newJava\project\demo111)
+11:01:10.880 INFO  org.example.demo111.Demo111Application - No active profile set, falling back to 1 default profile: "default"
+11:01:11.099 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+11:01:11.692 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+11:01:11.708 INFO  o.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-8081"]
+11:01:11.709 INFO  o.apache.catalina.core.StandardService - Starting service [Tomcat]
+11:01:11.709 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.14]
+11:01:11.760 INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 854 ms
+11:01:12.447 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 3ce210c4-6c90-4bab-a9b6-cefd8d77f6ac
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+11:01:12.488 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+11:01:12.579 INFO  o.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-8081"]
+11:01:12.592 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+11:01:12.597 INFO  org.example.demo111.Demo111Application - Started Demo111Application in 1.968 seconds (process running for 2.477)
+11:01:12.612 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+11:01:12.760 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@118e41b
+11:01:12.761 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+11:01:58.205 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+11:01:58.205 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+11:01:58.206 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+11:02:29.010 INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+11:02:29.016 INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+11:02:29.020 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+11:02:29.023 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+16:03:32.215 INFO  org.example.demo111.Demo111Application - Starting Demo111Application using Java 25.0.2 with PID 89516 (E:\newJava\project\demo111\target\classes started by lx in E:\newJava\project\demo111)
+16:03:32.218 INFO  org.example.demo111.Demo111Application - No active profile set, falling back to 1 default profile: "default"
+16:03:32.495 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+16:03:33.626 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+16:03:33.639 INFO  o.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-8081"]
+16:03:33.640 INFO  o.apache.catalina.core.StandardService - Starting service [Tomcat]
+16:03:33.640 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.14]
+16:03:33.679 INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1428 ms
+16:03:34.620 WARN  o.s.b.s.a.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: cdde5089-5899-417e-b542-565b7a6131cb
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+16:03:34.646 INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+16:03:34.744 INFO  o.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-8081"]
+16:03:34.759 INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+16:03:34.766 INFO  org.example.demo111.Demo111Application - Started Demo111Application in 2.854 seconds (process running for 3.759)
+16:03:34.783 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+16:03:35.055 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5c824e57
+16:03:35.056 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+16:03:47.033 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+16:03:47.033 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+16:03:47.034 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+16:18:10.438 INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+16:18:10.443 INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+16:18:10.447 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+16:18:10.454 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
